@@ -5,9 +5,9 @@ PRODID:adamgibbons/ics
 METHOD:PUBLISH
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:4V38NVNfMvgh1AL0lF1HZ
+UID:nBxAcgYbMWtaB6InfrHEd
 SUMMARY:「日本酒フェス2026 in 三井アウトレットパーク 木更津」初開催 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261104
 DESCRIPTION:**Description**\nRuns from 2026年11月1日（日） to 2026年11月3日（火）\n\n**
@@ -18,9 +18,9 @@ DESCRIPTION:**Description**\nRuns from 2026年11月1日（日） to 2026年11月
 LOCATION:千葉県木更津市金田東３丁目１−１
 END:VEVENT
 BEGIN:VEVENT
-UID:JuU_-Rb8DMIdGahJzAWJG
+UID:ZBIXdXqrZ2-s8bu9IMkAm
 SUMMARY:第32回 和酒フェスin中目黒 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261109
 DESCRIPTION:**Description**\nRuns from 2026年11月7日（土） to 2026年11月8日（日）\n\n**
@@ -30,9 +30,9 @@ DESCRIPTION:**Description**\nRuns from 2026年11月7日（土） to 2026年11月
 LOCATION:中目黒GTタワー前広場 （東京都目黒区上目黒2丁目1-1）
 END:VEVENT
 BEGIN:VEVENT
-UID:wSLANUUQ1A3Sej-ZWAfXk
+UID:Ow5TasLowwAeMxqzM62_E
 SUMMARY:「SAKE PARK」第7弾、11/13(金)-15(日)に渋谷 MIYASHITA PARKで開催！ Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261116
 DESCRIPTION:**Description**\nRuns from 2026年11月13日（金） to 2026年11月15日（日）\n\n
@@ -44,9 +44,9 @@ LOCATION:MIYASHITA PARK 屋上 \, 渋谷区立宮下公園 芝生ひろば\, (�
 	駅から徒歩約3分
 END:VEVENT
 BEGIN:VEVENT
-UID:Fj4f1Nx_7KRRTHURM2e4C
+UID:yKqobcYdK3RBDpAYE7l-z
 SUMMARY:日本料理 縁｜五感で巡る美食の旅　第4話～埼玉県 × 北西酒造 彩来～ Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261115
 DESCRIPTION:**Description**\nRuns from 2026年11月13日（金） to 2026年11月14日（土）\n\n
@@ -58,9 +58,9 @@ DESCRIPTION:**Description**\nRuns from 2026年11月13日（金） to 2026年11�
 LOCATION:〒101-0061　東京都千代田区神田三崎町1-1-16\, 庭のホテル 東京　1階離れ　「日本料理 縁」
 END:VEVENT
 BEGIN:VEVENT
-UID:GjqwZplSM5hUF4l6JGG3_
+UID:GDtRCS84-jAhmJI_QRQAR
 SUMMARY:【愛知の酒 ポップアップストア in 東京】愛知の酒蔵8蔵が有楽町・交通会館１階で試飲販売会 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261123
 DESCRIPTION:**Description**\nRuns from 2026年11月21日（土） to 2026年11月22日（日）\n\n
@@ -74,9 +74,9 @@ LOCATION:東京交通会館１階ピロティ 交通会館マルシェ内\, （�
 	線、東京メトロ有楽町線、丸ノ内線）徒歩1分、銀座駅（東京メトロ丸ノ内線、銀座線、日比谷線）徒歩3分
 END:VEVENT
 BEGIN:VEVENT
-UID:TrSJo_EMh2GSJv5Y0yvAf
+UID:V6lQ2bpT2hBM-qmzDYqhs
 SUMMARY:テーマ：秋の夜長に寄り添う日本酒(11/21～12/6) Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261207
 DESCRIPTION:**Description**\nRuns from 2026年11月21日（土） to 2026年12月6日（日）\n\n*
@@ -87,9 +87,9 @@ DESCRIPTION:**Description**\nRuns from 2026年11月21日（土） to 2026年12�
 LOCATION:東京都世田谷区若林3－18－5カリヨネビル1F\, セレビシエ・リーナ
 END:VEVENT
 BEGIN:VEVENT
-UID:QehaiamYMws-u8i1Ga8tN
+UID:BxoFiJ_UICTkbevSazg6m
 SUMMARY:～おもまい酒場～『秋深まる旨酒と手料理でカンパイ！晩酌夜会』by OMOROI.mainichi #37 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 DESCRIPTION:**Description**\nOn 2026年11月21日（土）\n\n**Address**\n場所：レンタルキッチンス
@@ -102,9 +102,9 @@ LOCATION:場所：レンタルキッチンスペースValvex 大井町店\, 〒1
 	1F
 END:VEVENT
 BEGIN:VEVENT
-UID:ARxC3GG8_WPDYDuQZKreb
+UID:BcZrqU9oeWOhmKDccrgvs
 SUMMARY:和菓子と酒、晩秋のペアリング2026 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 DESCRIPTION:**Description**\nOn 2026年11月27日（金）\n\n**Address**\n松本DOBUROCK\n
@@ -114,9 +114,9 @@ DESCRIPTION:**Description**\nOn 2026年11月27日（金）\n\n**Address**\n松�
 LOCATION:松本DOBUROCK\, 長野県松本市大手4-10-16
 END:VEVENT
 BEGIN:VEVENT
-UID:8sTvusKbjoMdYA-Wg7hq8
+UID:IAfK8C-tAq-mTx5yEUed_
 SUMMARY:吉乃川の日本酒ペアリングイベント「おさけの会」 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 DESCRIPTION:**Description**\nOn 2026年11月28日（土）\n\n**Address**\n【和食日和 おさけと 霞
@@ -127,9 +127,9 @@ DESCRIPTION:**Description**\nOn 2026年11月28日（土）\n\n**Address**\n【�
 LOCATION:【和食日和 おさけと 霞が関】\, 東京都千代田区霞が関3-2-6 東京倶楽部ビルディング 3F
 END:VEVENT
 BEGIN:VEVENT
-UID:yIiA6vCRDYV9nKii6b23v
+UID:tAtqnjc7jTKV2j3Fq8XvW
 SUMMARY:埼玉の人気酒蔵が終結！「酒蔵フェス Made in Saitama 2026」 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
 DESCRIPTION:**Description**\nRuns from 2026年11月28日（土） to 2026年11月29日（日）\n\n
@@ -141,9 +141,9 @@ DESCRIPTION:**Description**\nRuns from 2026年11月28日（土） to 2026年11�
 LOCATION:埼玉県所沢市東住吉10番1号\, エミテラス所沢2F TOKOROZAWA e-cuve\, （所沢駅西口より徒歩約4分）
 END:VEVENT
 BEGIN:VEVENT
-UID:wnMBIvuXY7rIxZXjM7rb-
+UID:9KJtcyDrlU-vBiAMr4fJO
 SUMMARY:シェア酒でシアワセ！｜2026大忘年会編！ Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 DESCRIPTION:**Description**\nOn 2026年12月9日（水）\n\n**Address**\n中央区日本橋本町１丁目４−
@@ -154,9 +154,9 @@ DESCRIPTION:**Description**\nOn 2026年12月9日（水）\n\n**Address**\n中央
 LOCATION:中央区日本橋本町１丁目４−１２ カネダ日本橋センタービルディング 1階
 END:VEVENT
 BEGIN:VEVENT
-UID:FMKOncGxiFFqr9Ay2P4rr
+UID:ZMcCt-WXYeDLgfOpfvC0y
 SUMMARY:にほんしゅ ひと巡り ー新橋 2026ー Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 DESCRIPTION:**Description**\nRuns from 2026年12月12日（土） to 2026年12月13日（日）\n\n
@@ -167,9 +167,9 @@ DESCRIPTION:**Description**\nRuns from 2026年12月12日（土） to 2026年12�
 LOCATION:ミーティングスペースAP新橋\, 東京都港区新橋１丁目１２−９ 新橋プレイス3F
 END:VEVENT
 BEGIN:VEVENT
-UID:sg0JPVZpspNnTBV8JWPeC
+UID:TiQ-uybV7FmhJVc9z9U_T
 SUMMARY:【有料試飲会】日本酒試飲販売会～冬だけの味わいを、飲み比べて～ Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261228
 DESCRIPTION:**Description**\nRuns from 2026年12月12日（土） to 2026年12月27日（日）\n\n
@@ -181,9 +181,9 @@ DESCRIPTION:**Description**\nRuns from 2026年12月12日（土） to 2026年12�
 LOCATION:セレビシエ・リーナ\, 〒154-0023 東京都世田谷区若林3-18-5 カリヨネビル1F
 END:VEVENT
 BEGIN:VEVENT
-UID:pEYusY_mfauu3lcLFeNo3
+UID:VK9SP7tNE5S4RplPJiuaE
 SUMMARY:新酒インストアー試飲会 Part1 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 DESCRIPTION:**Description**\nOn 2026年12月13日（日）\n\n**Address**\n東京都新宿区早稲田鶴巻町
@@ -193,10 +193,10 @@ DESCRIPTION:**Description**\nOn 2026年12月13日（日）\n\n**Address**\n東�
 LOCATION:東京都新宿区早稲田鶴巻町541
 END:VEVENT
 BEGIN:VEVENT
-UID:OpMeFiYiy8hJe7N1Cre1Z
+UID:w-vHVrCS9yAZhUbWLIyq3
 SUMMARY:～おもまい酒場 Christmas Special～『今年最後のごほうび酒場！手料理＆日本酒クリスマス』by OMOROI.maini
 	chi #38 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 DESCRIPTION:**Description**\nOn 2026年12月19日（土）\n\n**Address**\n場所：レンタルキッチンス
@@ -209,9 +209,9 @@ LOCATION:場所：レンタルキッチンスペースPatia(パティア) 西新
 	2F
 END:VEVENT
 BEGIN:VEVENT
-UID:oyPpBTZHeZdJpjTjPK8-l
+UID:plfIDFjl30lMHH41_nPMg
 SUMMARY:＜幻の銘酒＞褒紋正宗 特別販売イベント Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261231
 DESCRIPTION:**Description**\nRuns from 2026年12月25日（金） to 2026年12月30日（水）\n\n
@@ -222,9 +222,23 @@ DESCRIPTION:**Description**\nRuns from 2026年12月25日（金） to 2026年12�
 LOCATION:築地角打ち 旅手箱\, 東京都中央区築地6-26-1 築地魚河岸 小田原橋棟 3F SPACE 海と街と
 END:VEVENT
 BEGIN:VEVENT
-UID:gdaZ52MzK_tS0h9Uz6iz6
+UID:81PNak0_A5keMvRqkU0zB
+SUMMARY:八王子八福神めぐり完成色紙特典お正月祝酒🍶プレゼント Sake Event
+DTSTAMP:20261228T215653Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:**Description**\nRuns from 2027年1月1日（金） to 2027年1月10日（日）\n\n**A
+	ddress**\n東京都八王子市千人町2-3-3佐藤ビル2階\nJR西八王子駅北口徒歩３分\n✆042-673-7666\n\n**Link**\
+	nhttps://tokyo-sake-calendar.com/event/%e5%85%ab%e7%8e%8b%e5%ad%90%e5%85%a
+	b%e7%a6%8f%e7%a5%9e%e3%82%81%e3%81%90%e3%82%8a%e5%ae%8c%e6%88%90%e8%89%b2%
+	e7%b4%99%e7%89%b9%e5%85%b8%e3%81%8a%e6%ad%a3%e6%9c%88%e7%a5%9d%e9%85%92%f0
+	%9f%8d%b6/
+LOCATION:東京都八王子市千人町2-3-3佐藤ビル2階\, JR西八王子駅北口徒歩３分\, ✆042-673-7666
+END:VEVENT
+BEGIN:VEVENT
+UID:ey0q7TlTphkEz-fXLUr9H
 SUMMARY:一蔵一会 vol.13 高橋商店「ESG×日本酒」 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 DESCRIPTION:**Description**\nOn 2027年1月9日（土）\n\n**Address**\n東京都千代田区霞が関３丁目２
@@ -234,9 +248,9 @@ DESCRIPTION:**Description**\nOn 2027年1月9日（土）\n\n**Address**\n東京�
 LOCATION:東京都千代田区霞が関３丁目２−６ 東京倶楽部ビルディング 3F
 END:VEVENT
 BEGIN:VEVENT
-UID:f7ix2oCXvtggDCzXD0xum
+UID:dzqfDozUSWD0amZK3MFc0
 SUMMARY:【1/9〜11 御徒町】全国16酒蔵の新酒・燗酒が集結！ふるさとグルメてらす～新春まつり～ Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270112
 DESCRIPTION:**Description**\nRuns from 2027年1月9日（土） to 2027年1月11日（月）\n\n**A
@@ -247,9 +261,9 @@ DESCRIPTION:**Description**\nRuns from 2027年1月9日（土） to 2027年1月11
 LOCATION:おかちまちパンダ広場（東京都台東区上野3-26）
 END:VEVENT
 BEGIN:VEVENT
-UID:Nqb6WGbvtKLgb9SbQ32IC
+UID:cKcsmWvkMFKRFLs3iysHu
 SUMMARY:銘酒紀行 第四夜「来福」｜来福酒造・藤村俊文社長と楽しむ日本酒5種と浜尚のミニコース Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 DESCRIPTION:**Description**\nOn 2027年1月12日（火）\n\n**Address**\n東京都武蔵野市吉祥寺本町1
@@ -260,9 +274,9 @@ DESCRIPTION:**Description**\nOn 2027年1月12日（火）\n\n**Address**\n東京
 LOCATION:東京都武蔵野市吉祥寺本町1-11-27 PAL吉 3F　おさかな居酒屋 浜尚
 END:VEVENT
 BEGIN:VEVENT
-UID:7bTzBmB6CzhDw2hGYVy3H
+UID:nwY64_3P5U55fsd1arL9F
 SUMMARY:第2回 プレミアム和酒フェス in 日本橋 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270117
 DESCRIPTION:**Description**\nRuns from 2027年1月15日（金） to 2027年1月16日（土）\n\n**
@@ -276,9 +290,9 @@ LOCATION:会場：KABUTO ONE 4F ホール＆カンファレンス\, 　〒103-00
 	丸の内線「東京」駅 八重洲北口 徒歩12分
 END:VEVENT
 BEGIN:VEVENT
-UID:yZ1G8dgkDRcOyHAEshZ5Z
+UID:GVNlthr0WZOvHXc_etsal
 SUMMARY:信州の日本酒をたしなむ旅 Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 DESCRIPTION:**Description**\nRuns from 2027年1月16日（土） to 2027年1月17日（日）\n\n**
@@ -290,14 +304,54 @@ LOCATION:大信州酒造　〒390-0852 長野県松本市島立2380\, EH酒造�
 	岩波酒造〒390-0221 長野県松本市里山辺5159\, 信州そば処 榑木野　〒390-0852 長野県松本市島立859
 END:VEVENT
 BEGIN:VEVENT
-UID:hl-ZVfcWO2BtRwO1NU4a1
+UID:BGo9ZWZepghPYJQvZZdWY
+SUMMARY:おもまい酒場 #39新春Special／#40 Valentine Special／#41春酒Special（厳選日本酒飲み放題×手料
+	理） Sake Event
+DTSTAMP:20261228T215653Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:**Description**\nOn 2027年1月23日（土）\n\n**Address**\n東京都品川区大井町 レンタ
+	ルキッチンスペースValvex大井町店\n\n**Link**\nhttps://tokyo-sake-calendar.com/event/%e3
+	%81%8a%e3%82%82%e3%81%be%e3%81%84%e9%85%92%e5%a0%b4-39%e6%96%b0%e6%98%a5sp
+	ecial%ef%bc%8f40-valentine-special%ef%bc%8f41%e6%98%a5%e9%85%92special%ef%
+	bc%88%e5%8e%b3%e9%81%b8%e6%97%a5%e6%9c%ac/
+LOCATION:東京都品川区大井町 レンタルキッチンスペースValvex大井町店
+END:VEVENT
+BEGIN:VEVENT
+UID:Tn6aK8Hwic0h6ORlJhPDX
+SUMMARY:シェア酒でシアワセ！｜with 三重テラス編 Sake Event
+DTSTAMP:20261228T215653Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DESCRIPTION:**Description**\nOn 2027年1月26日（火）\n\n**Address**\n東京都中央区日本橋本町1-
+	4-12 1F\n\n**Link**\nhttps://tokyo-sake-calendar.com/event/%e3%82%b7%e3%82
+	%a7%e3%82%a2%e9%85%92%e3%81%a7%e3%82%b7%e3%82%a2%e3%83%af%e3%82%bb%ef%bc%8
+	1%ef%bd%9cwith-%e4%b8%89%e9%87%8d%e3%83%86%e3%83%a9%e3%82%b9%e7%b7%a8/
+LOCATION:東京都中央区日本橋本町1-4-12 1F
+END:VEVENT
+BEGIN:VEVENT
+UID:h7ygYWx5YBEficCUf8wMG
 SUMMARY:Hello\, SAKE Sake Event
-DTSTAMP:20261221T204523Z
+DTSTAMP:20261228T215653Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 DESCRIPTION:**Description**\nOn 2027年2月6日（土）\n\n**Address**\n東京都渋谷区 渋谷2丁目22
 	-6 幸和ビル１０階\n\n**Link**\nhttps://tokyo-sake-calendar.com/event/hello-sake/
 LOCATION:東京都渋谷区 渋谷2丁目22-6 幸和ビル１０階
+END:VEVENT
+BEGIN:VEVENT
+UID:ujmIeBKORmuSZF9NJ7bke
+SUMMARY:太田和彦のふらり旅 新・居酒屋百選 presents トークライブ 太田和彦 × あおい有紀 『今年も日本酒と居酒屋を語ってみよう』 
+	Sake Event
+DTSTAMP:20261228T215653Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+DESCRIPTION:**Description**\nOn 2027年2月11日（木）\n\n**Address**\nLOFT9 Shibuya
+	（東京都渋谷区円山町１−５ 1F キノハウス）\n\n**Link**\nhttps://tokyo-sake-calendar.com/event
+	/%e5%a4%aa%e7%94%b0%e5%92%8c%e5%bd%a6%e3%81%ae%e3%81%b5%e3%82%89%e3%82%8a%
+	e6%97%85-%e6%96%b0%e3%83%bb%e5%b1%85%e9%85%92%e5%b1%8b%e7%99%be%e9%81%b8-p
+	resents-%e3%83%88%e3%83%bc%e3%82%af%e3%83%a9%e3%82%a4/
+LOCATION:LOFT9 Shibuya（東京都渋谷区円山町１−５ 1F キノハウス）
 END:VEVENT
 END:VCALENDAR
 
